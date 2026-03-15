@@ -1,0 +1,1 @@
+alert("Toady no class")
